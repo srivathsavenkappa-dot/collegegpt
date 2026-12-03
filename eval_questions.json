@@ -1,0 +1,10 @@
+[
+  {"question": "What is the minimum attendance required for exams?",
+   "in_scope": true, "expected_keywords": ["75%"],
+   "expected_source": "college_rulebook.pdf", "expected_page": 12},
+  {"question": "What happens if I fall sick during mid-terms?",
+   "in_scope": true, "expected_keywords": ["medical"],
+   "expected_source": "college_rulebook.pdf", "expected_page": null},
+  {"question": "Who won the FIFA World Cup in 2022?",
+   "in_scope": false}
+]
